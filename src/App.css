@@ -1,31 +1,167 @@
-.App {
-  text-align: center;
-}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #121214; 
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-.App-header {
-  background-color: #282c34;
+.app {
+  margin: 0;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #121214, #1a1a1e);
+  font-family: Arial, Helvetica, sans-serif;
   min-height: 100vh;
+  box-sizing: border-box;
+
+ 
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+
+.div {
+  background-color: #ffffff;
+  padding: 30px 24px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-sizing: border-box;
+  width: 100%; 
+  margin: 0;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  justify-content: space-between;
+  min-height: 280px; 
+}
+
+
+.div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+.div.curtido {
+  border: 3px solid #ff4a5a;
+  box-shadow: 0px 8px 30px rgba(255, 74, 90, 0.4);
+}
+
+
+h2 {
+  color: #111111;
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 16px;
+  color: #444444;
+  margin: 10px 0;
+}
+
+.numero {
+  font-size: 54px;
+  font-weight: bold;
+  color: #111111;
+  margin: 10px 0;
+  line-height: 1;
+}
+
+.curtidas {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff4a5a;
+}
+
+.destaque {
+  color: #ff4a5a;
+  font-weight: bold;
+}
+
+.mensagem {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.aviso {
+  font-size: 13px;
+  color: #777777;
+  margin-top: 8px;
+}
+
+.carregando {
+  font-size: 20px;
+  color: #fba94c;
+  font-weight: bold;
+}
+
+
+.input-nome {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 15px;
+  text-align: center;
+  outline: none;
+  transition: 0.2s;
+  box-sizing: border-box;
+}
+
+.input-nome:focus {
+  border-color: #111111;
+}
+
+
+.botoes {
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+/* Botões */
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
   color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
 }
 
-.heart {
-  color: #ff0000;
+button:active {
+  transform: scale(0.98);
 }
 
-.small {
-  font-size: 0.75rem;
+.btn-verde {
+  background-color: #2e7d32;
+}
+
+.btn-vermelho {
+  background-color: #d32f2f;
+}
+
+.btn-curtir {
+  background-color: #ff4a5a;
+  margin-top: auto;
+  width: 100%;
+}
+
+.btn-expandir {
+  background-color: #111111;
+  width: 100%;
 }
